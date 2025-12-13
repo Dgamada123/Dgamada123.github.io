@@ -1,7 +1,7 @@
 # Dgamada123.github.io
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+  <!-- <head> -->
     <title>Climate Change and Health</title>
-  </head>
+  <!-- </head> -->
 </html>
